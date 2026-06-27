@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Farras 🌅</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Sky background -->
+<div class="sky-bg"></div>
+
+<!-- Stars -->
+<div class="stars" id="stars"></div>
+
+<!-- Sun -->
+<div class="sun"></div>
+
+<!-- Horizon silhouette -->
+<svg class="horizon" viewBox="0 0 1440 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <!-- City / mountain silhouette -->
+  <path d="
+    M0,200 L0,160
+    L40,160 L40,120 L55,120 L55,100 L60,95 L65,100 L65,120 L80,120 L80,160
+    L100,160 L100,130 L105,125 L110,130 L110,160
+    L130,160 L130,140 L140,130 L143,125 L146,130 L155,140 L155,160
+    L170,160 L170,145 L175,140 L180,145 L180,160
+    L200,160 L200,110 L205,100 L208,95 L211,100 L215,105 L215,110 L230,110 L230,160
+    L250,160 L250,135 L260,125 L265,120 L270,125 L280,135 L280,160
+    L310,160 L310,145 L320,135 L325,130 L330,135 L340,145 L340,160
+    L380,160 L380,150 L420,130 L460,120 L500,115 L540,118 L580,125 L620,130
+    L680,130 L720,125 L760,120 L800,118 L840,122 L880,130 L920,140
+    L960,150 L1000,155 L1040,145 L1080,130
+    L1100,130 L1100,145 L1110,135 L1115,128 L1120,135 L1130,145 L1130,130
+    L1160,130 L1160,110 L1165,100 L1168,94 L1171,100 L1175,105 L1175,110 L1190,110 L1190,130
+    L1210,130 L1210,140 L1220,130 L1225,125 L1230,130 L1240,140 L1240,130
+    L1260,130 L1260,155 L1280,160
+    L1310,160 L1310,135 L1315,128 L1320,120 L1323,115 L1326,120 L1330,128 L1335,135 L1335,160
+    L1360,160 L1360,148 L1370,140 L1375,135 L1380,140 L1390,148 L1390,160
+    L1420,160 L1420,150 L1430,145 L1435,142 L1440,145 L1440,200 Z
+  " fill="#0f0720" opacity="0.9"/>
+  <!-- foreground hills -->
+  <path d="M0,200 Q180,155 360,170 Q540,185 720,165 Q900,145 1080,170 Q1260,190 1440,160 L1440,200 Z"
+        fill="#0a051a" opacity="0.95"/>
+</svg>
+
+<!-- MAIN CONTENT -->
+<div class="page" id="page-main">
+  <div class="card" id="card-main">
+    <p class="eyebrow">untukmu</p>
+    <h1>Halo Farras,<br/>gimana kabarnya?</h1>
+    <p class="subtitle">aku penasaran nih ^_^</p>
+    <div class="btn-row">
+      <button class="btn btn-a" onclick="showResponse('good')">(❁´◡`❁) Baikk bangett</button>
+      <button class="btn btn-b" onclick="showResponse('sad')">(┬┬﹏┬┬) Wahh lagi nggak banget nih</button>
+    </div>
+  </div>
+
+  <!-- RESPONSE: GOOD -->
+  <div class="card response-page" id="resp-good">
+    <p class="eyebrow">Kabar gembira!</p>
+    <p class="response-msg">"Wahh senang mengetahuinya ras! Turut berbahagia! :D"</p>
+
+    <!-- CAKE SVG -->
+    <div class="cake-wrap">
+      <svg class="cake-svg" width="160" height="190" viewBox="0 0 160 190">
+        <!-- candle glow halos -->
+        <circle class="candle-glow" cx="55" cy="68" r="14" fill="#ffb347" opacity="0.2"/>
+        <circle class="candle-glow" cx="80" cy="55" r="16" fill="#ffb347" opacity="0.2"/>
+        <circle class="candle-glow" cx="105" cy="68" r="14" fill="#ffb347" opacity="0.2"/>
+
+        <!-- flames -->
+        <g class="flame" style="--delay:0s">
+          <ellipse cx="55" cy="60" rx="4" ry="8" fill="#ffe9b0"/>
+          <ellipse cx="55" cy="63" rx="2.5" ry="5" fill="#ff6b35"/>
+        </g>
+        <g class="flame2" style="--delay:0.2s">
+          <ellipse cx="80" cy="47" rx="5" ry="9" fill="#ffe9b0"/>
+          <ellipse cx="80" cy="51" rx="3" ry="6" fill="#ff6b35"/>
+        </g>
+        <g class="flame3" style="--delay:0.1s">
+          <ellipse cx="105" cy="60" rx="4" ry="8" fill="#ffe9b0"/>
+          <ellipse cx="105" cy="63" rx="2.5" ry="5" fill="#ff6b35"/>
+        </g>
+
+        <!-- candles -->
+        <rect x="50" y="68" width="10" height="22" rx="3" fill="#c9536e"/>
+        <rect x="75" y="55" width="10" height="22" rx="3" fill="#ff6b35"/>
+        <rect x="100" y="68" width="10" height="22" rx="3" fill="#c9536e"/>
+
+        <!-- cake top -->
+        <ellipse cx="80" cy="90" rx="60" ry="12" fill="#ffd580"/>
+        <!-- frosting drip -->
+        <path d="M20,90 Q22,100 18,106 Q24,102 26,110 Q30,100 30,90" fill="#fff1e6" opacity="0.7"/>
+        <path d="M140,90 Q138,100 142,106 Q136,102 134,110 Q130,100 130,90" fill="#fff1e6" opacity="0.7"/>
+        <path d="M55,88 Q54,98 50,104 Q56,100 57,108 Q62,98 62,88" fill="#fff1e6" opacity="0.7"/>
+        <path d="M105,88 Q106,98 110,104 Q104,100 103,108 Q98,98 98,88" fill="#fff1e6" opacity="0.7"/>
+
+        <!-- top tier -->
+        <rect x="20" y="90" width="120" height="34" rx="6" fill="#ff6b35"/>
+        <rect x="20" y="107" width="120" height="5" rx="0" fill="#c9536e" opacity="0.5"/>
+        <circle cx="42" cy="98" r="3.5" fill="#ffe9b0" opacity="0.8"/>
+        <circle cx="60" cy="104" r="3" fill="#ffe9b0" opacity="0.7"/>
+        <circle cx="80" cy="99" r="4" fill="#ffe9b0" opacity="0.9"/>
+        <circle cx="100" cy="104" r="3" fill="#ffe9b0" opacity="0.7"/>
+        <circle cx="118" cy="98" r="3.5" fill="#ffe9b0" opacity="0.8"/>
+
+        <!-- middle tier -->
+        <ellipse cx="80" cy="124" rx="66" ry="13" fill="#ffb347"/>
+        <rect x="14" y="124" width="132" height="36" rx="6" fill="#c9536e"/>
+        <rect x="14" y="140" width="132" height="6" rx="0" fill="#ff6b35" opacity="0.4"/>
+        <circle cx="35" cy="133" r="3.5" fill="#fff1e6" opacity="0.7"/>
+        <circle cx="56" cy="140" r="3" fill="#fff1e6" opacity="0.6"/>
+        <circle cx="80" cy="134" r="4.5" fill="#fff1e6" opacity="0.8"/>
+        <circle cx="104" cy="140" r="3" fill="#fff1e6" opacity="0.6"/>
+        <circle cx="125" cy="133" r="3.5" fill="#fff1e6" opacity="0.7"/>
+
+        <!-- bottom plate / base -->
+        <ellipse cx="80" cy="160" rx="72" ry="14" fill="#1a0a2e" opacity="0.35"/>
+        <ellipse cx="80" cy="158" rx="70" ry="6" fill="#ffb347" opacity="0.6"/>
+
+        <!-- sparkles -->
+        <g class="sparkle" style="--tx:-12px;--ty:-14px;--delay:0s">
+          <text x="28" y="78" font-size="12" fill="#ffb347">✦</text>
+        </g>
+        <g class="sparkle" style="--tx:10px;--ty:-16px;--delay:0.6s">
+          <text x="118" y="74" font-size="10" fill="#ffd580">✦</text>
+        </g>
+        <g class="sparkle" style="--tx:-8px;--ty:-10px;--delay:1.2s">
+          <text x="68" y="38" font-size="8" fill="#fff1e6">✦</text>
+        </g>
+        <g class="sparkle" style="--tx:12px;--ty:-12px;--delay:0.9s">
+          <text x="90" y="40" font-size="11" fill="#ff6b35">✦</text>
+        </g>
+      </svg>
+    </div>
+
+    <div class="bday-divider">selamat ulang tahun</div>
+    <p class="bday-text">
+      Aku di sini mau ngucapin selamat ulang tahun ras!<br/>
+      Semoga keluarga sehat selalu dan semua hal yang ingin kamu gapai dapat tercapai. ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
+    </p>
+    <button class="back-btn" onclick="goBack()">← kembali</button>
+  </div>
+
+  <!-- RESPONSE: SAD -->
+  <div class="card response-page" id="resp-sad">
+    <p class="eyebrow">it's okay</p>
+    <p class="response-msg">"Tidak apa Ras, sedih untuk sementara waktu itu wajar kok! Aku percaya kamu pasti bisa bangkit kembali! ヾ(•ω•`)o"</p>
+
+    <div class="cake-wrap">
+      <svg class="cake-svg" width="160" height="190" viewBox="0 0 160 190">
+        <circle class="candle-glow" cx="55" cy="68" r="14" fill="#8b5cf6" opacity="0.2"/>
+        <circle class="candle-glow" cx="80" cy="55" r="16" fill="#8b5cf6" opacity="0.2"/>
+        <circle class="candle-glow" cx="105" cy="68" r="14" fill="#8b5cf6" opacity="0.2"/>
+
+        <g class="flame" style="--delay:0s">
+          <ellipse cx="55" cy="60" rx="4" ry="8" fill="#ffe9b0"/>
+          <ellipse cx="55" cy="63" rx="2.5" ry="5" fill="#8b5cf6"/>
+        </g>
+        <g class="flame2" style="--delay:0.2s">
+          <ellipse cx="80" cy="47" rx="5" ry="9" fill="#ffe9b0"/>
+          <ellipse cx="80" cy="51" rx="3" ry="6" fill="#8b5cf6"/>
+        </g>
+        <g class="flame3" style="--delay:0.1s">
+          <ellipse cx="105" cy="60" rx="4" ry="8" fill="#ffe9b0"/>
+          <ellipse cx="105" cy="63" rx="2.5" ry="5" fill="#8b5cf6"/>
+        </g>
+
+        <rect x="50" y="68" width="10" height="22" rx="3" fill="#8b5cf6"/>
+        <rect x="75" y="55" width="10" height="22" rx="3" fill="#c9536e"/>
+        <rect x="100" y="68" width="10" height="22" rx="3" fill="#8b5cf6"/>
+
+        <ellipse cx="80" cy="90" rx="60" ry="12" fill="#c9b8f0"/>
+        <path d="M22,90 Q24,100 20,106 Q26,102 28,110 Q32,100 32,90" fill="#fff1e6" opacity="0.7"/>
+        <path d="M138,90 Q136,100 140,106 Q134,102 132,110 Q128,100 128,90" fill="#fff1e6" opacity="0.7"/>
+        <path d="M57,88 Q56,98 52,104 Q58,100 59,108 Q64,98 64,88" fill="#fff1e6" opacity="0.7"/>
+        <path d="M103,88 Q104,98 108,104 Q102,100 101,108 Q96,98 96,88" fill="#fff1e6" opacity="0.7"/>
+
+        <rect x="20" y="90" width="120" height="34" rx="6" fill="#8b5cf6"/>
+        <rect x="20" y="107" width="120" height="5" fill="#6d3cc9" opacity="0.5"/>
+        <circle cx="42" cy="98" r="3.5" fill="#ffe9b0" opacity="0.8"/>
+        <circle cx="60" cy="104" r="3" fill="#ffe9b0" opacity="0.7"/>
+        <circle cx="80" cy="99" r="4" fill="#ffe9b0" opacity="0.9"/>
+        <circle cx="100" cy="104" r="3" fill="#ffe9b0" opacity="0.7"/>
+        <circle cx="118" cy="98" r="3.5" fill="#ffe9b0" opacity="0.8"/>
+
+        <ellipse cx="80" cy="124" rx="66" ry="13" fill="#c9b8f0"/>
+        <rect x="14" y="124" width="132" height="36" rx="6" fill="#c9536e"/>
+        <rect x="14" y="140" width="132" height="6" fill="#a03050" opacity="0.4"/>
+        <circle cx="35" cy="133" r="3.5" fill="#fff1e6" opacity="0.7"/>
+        <circle cx="56" cy="140" r="3" fill="#fff1e6" opacity="0.6"/>
+        <circle cx="80" cy="134" r="4.5" fill="#fff1e6" opacity="0.8"/>
+        <circle cx="104" cy="140" r="3" fill="#fff1e6" opacity="0.6"/>
+        <circle cx="125" cy="133" r="3.5" fill="#fff1e6" opacity="0.7"/>
+
+        <ellipse cx="80" cy="160" rx="72" ry="14" fill="#1a0a2e" opacity="0.35"/>
+        <ellipse cx="80" cy="158" rx="70" ry="6" fill="#8b5cf6" opacity="0.5"/>
+
+        <g class="sparkle" style="--tx:-12px;--ty:-14px;--delay:0s">
+          <text x="28" y="78" font-size="12" fill="#c9b8f0">✦</text>
+        </g>
+        <g class="sparkle" style="--tx:10px;--ty:-16px;--delay:0.6s">
+          <text x="118" y="74" font-size="10" fill="#c9536e">✦</text>
+        </g>
+        <g class="sparkle" style="--tx:-8px;--ty:-10px;--delay:1.2s">
+          <text x="68" y="38" font-size="8" fill="#fff1e6">✦</text>
+        </g>
+        <g class="sparkle" style="--tx:12px;--ty:-12px;--delay:0.9s">
+          <text x="90" y="40" font-size="11" fill="#8b5cf6">✦</text>
+        </g>
+      </svg>
+    </div>
+
+    <div class="bday-divider">selamat ulang tahun</div>
+    <p class="bday-text">
+      Aku di sini mau ngucapin selamat ulang tahun ras!<br/>
+      Semoga keluarga sehat selalu dan semua hal yang ingin kamu gapai dapat tercapai. ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
+    </p>
+    <button class="back-btn" onclick="goBack()">← kembali</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
